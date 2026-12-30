@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaCart - AI Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="#">Nova<span>Cart</span></a>
+    <div class="search-wrap">
+      <input id="search-input" type="search" placeholder="Search products..." aria-label="Search products">
+      <button id="search-button">Search</button>
+    </div>
+    <button id="cart-button" class="cart-button">Cart <span id="cart-count">0</span></button>
+  </header>
+  <main>
+    <section class="hero">
+      <div><p class="eyebrow">AI-powered shopping</p><h1>Find the right product, faster.</h1><p>Browse our catalogue or ask the AI Shopping Assistant.</p></div>
+      <div class="hero-badge">Gemini 3.1<br>Flash-Lite</div>
+    </section>
+    <section class="category-section">
+      <h2>Shop by category</h2>
+      <div id="category-list" class="category-list"></div>
+    </section>
+    <section>
+      <div class="section-heading"><h2 id="listing-title">All Products</h2><span id="result-count"></span></div>
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+  </main>
+  <aside id="cart-panel" class="cart-panel" aria-hidden="true">
+    <div class="cart-header"><h2>Your Cart</h2><button id="close-cart" aria-label="Close cart">×</button></div>
+    <div id="cart-items"></div>
+    <div class="cart-total"><strong>Total</strong><strong id="cart-total">₹0</strong></div>
+  </aside>
+  <div id="cart-overlay" class="overlay"></div>
+  <button id="chat-toggle" class="chat-toggle">AI Assistant</button>
+  <section id="chat-panel" class="chat-panel" aria-hidden="true">
+    <div class="chat-header"><div><strong>AI Shopping Assistant</strong><small>Catalogue-grounded responses</small></div><button id="close-chat">×</button></div>
+    <div id="chat-messages" class="chat-messages">
+      <div class="chat-message bot">Hello! Ask me to recommend, search, compare or explain products.</div>
+    </div>
+    <form id="chat-form" class="chat-form">
+      <input id="chat-input" maxlength="2000" placeholder="Try: Suggest a smartphone under ₹20,000" aria-label="Chat message">
+      <button type="submit">Send</button>
+    </form>
+  </section>
+  <script src="script.js"></script>
+  <script src="ai-chat.js"></script>
+</body>
+</html>
